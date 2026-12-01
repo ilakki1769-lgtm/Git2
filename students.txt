@@ -1,1 +1,3 @@
 name : mega
+dep : CSDA
+college : sankara college of science and commerce
